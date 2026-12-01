@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "items": [
+    {
+      "id": "comments",
+      "name": "配信モニター",
+      "description": "YouTube と Twitch のコメントと、いま見ている人の数・出入りをまとめて見られます。コメントは小さい窓や OBS に出し、VOICEVOX で読み上げます。",
+      "version": "1.5.0",
+      "minApp": "1.12.0",
+      "permissions": [
+        "net",
+        "overlay",
+        "voicevox",
+        "obsStatus",
+        "monitorApp"
+      ],
+      "url": "packages/comments-1.5.0.json",
+      "sha256": "e72846ced41a24357c06229e673e41c2746c02c998865c711b06b7de94a8695a",
+      "sig": "2jln2wOvBjIUtkN4yxJZX4Ww92ONV+0rN+WKVswLeQTIc0v+kiBMPFOUJnNK9Rd2QnHRAxmECb73cKI5fuDSCg=="
+    },
+    {
+      "id": "discord",
+      "name": "Discord 読み上げ",
+      "description": "（試験中）Discord の通話相手の声をこの PC で文字にし、VOICEVOX の声で読み上げます（声の置き換え）。テキストチャットも読めます。",
+      "version": "1.0.0",
+      "minApp": "1.14.0",
+      "permissions": [
+        "discord",
+        "voicevox",
+        "overlay"
+      ],
+      "url": "packages/discord-1.0.0.json",
+      "sha256": "5df35e3066e4ae9486a08670aff5bfa50f570e36a16d114e5e38c44a459c614b",
+      "sig": "bejzJEvn180oEXQE3sqMQvhYFWS/fHgovVHjpf4yU9DCEGYWaN9pMMdgr7UuAeb0H+PhKFnpYozfLtYxPoKBAA=="
+    },
+    {
+      "id": "headtrack",
+      "name": "ヘッドトラッキング",
+      "description": "頭の向きと位置を TrackIR に対応したゲームへ渡し、視点を動かします（Windows）。",
+      "version": "2.2.0",
+      "minApp": "1.7.0",
+      "permissions": [
+        "pose",
+        "trackir"
+      ],
+      "url": "packages/headtrack-2.2.0.json",
+      "sha256": "200163dbe2e41d0c34f8103eec92f10c06abce1fed6dac8dfbd6fc0deaeb9cb9",
+      "sig": "Ux0r7C0xhTsK8rrJAGy6nFeXgqNH9yt/CUw0pJL+UlucpIP1mKhdWelHJl4ax+wq3iknRTWl3+I5zlG1uXgnDg=="
+    },
+    {
+      "id": "obsctl",
+      "name": "配信コントロール",
+      "description": "OBS の配信と録画を操作し、シーンや音を切り替えます。",
+      "version": "1.0.2",
+      "minApp": "1.9.0",
+      "permissions": [
+        "obs"
+      ],
+      "url": "packages/obsctl-1.0.2.json",
+      "sha256": "5363d911edb110f4b1162382228a6753917b3d54b5e30177988faf68e8561a49",
+      "sig": "xEdLajtwYyvsPFLDRU0r3/8lh6JWrGv3suVOpZvK6GBLBwGU0S/4AF4jtsk5oZh+VLKGnDVh8ZYcRyv6vzblBg=="
+    }
+  ]
+}
