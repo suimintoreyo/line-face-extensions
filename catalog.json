@@ -21,15 +21,15 @@
       "id": "headtrack",
       "name": "ヘッドトラッキング",
       "description": "頭の向きと位置を TrackIR に対応したゲームへ渡し、視点を動かします（Windows）。",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "minApp": "1.7.0",
       "permissions": [
         "pose",
         "trackir"
       ],
-      "url": "packages/headtrack-2.2.0.json",
-      "sha256": "200163dbe2e41d0c34f8103eec92f10c06abce1fed6dac8dfbd6fc0deaeb9cb9",
-      "sig": "Ux0r7C0xhTsK8rrJAGy6nFeXgqNH9yt/CUw0pJL+UlucpIP1mKhdWelHJl4ax+wq3iknRTWl3+I5zlG1uXgnDg=="
+      "url": "packages/headtrack-2.3.0.json",
+      "sha256": "5dfc5f1c8504869e5b48d522994d49b5e0fda5c2d095e2a8f95e0969bff0eed8",
+      "sig": "CKh8M8fL/XXzUPFDpbaNrVEvRDOJLeaDZfxmLTL2FmeRUqagUtwsMA79VYQqCZWZAGnkk63yAXsluRilODklBw=="
     },
     {
       "id": "obsctl",
