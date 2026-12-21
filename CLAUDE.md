@@ -1,0 +1,11 @@
+# line-face-extensions
+
+線画アバター（line-face）の PC アプリに入れる拡張機能の公開カタログ。署名済みの書き出し物だけを置く。
+
+## 主な場所
+- `catalog.json`（と `catalog-2.json`）：拡張機能の一覧（名前・版・すること・指紋と署名）
+- `packages/`：署名した拡張機能の中身（`<名前>-<版>.json`）
+
+## 決まりごと
+- ここのファイルは手で書かない。元のソースは `~/dev/simply_face_tracking/extensions/` にあり、そちらで `npm run ext:build` して書き出す（手順は simply_face_tracking の CLAUDE.md の「リリース」）
+- 公開リポジトリなので、commit・push の前に中身を確かめる
