@@ -9,3 +9,4 @@
 ## 決まりごと
 - ここのファイルは手で書かない。元のソースは `~/dev/simply_face_tracking/extensions/` にあり、そちらで `npm run ext:build` して書き出す（手順は simply_face_tracking の CLAUDE.md の「リリース」）
 - 公開リポジトリなので、commit・push の前に中身を確かめる
+- あとで「なんでこうしたんだっけ」となりそうな設計の決定をしたら ADR（`docs/adr/`）に書く。その辺りの設計を変える前には関係する ADR を読む。小さな変更には要らない
